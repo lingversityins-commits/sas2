@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lingversity Web Page</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6fb;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#1e2a38;
+color:white;
+}
+
+nav h2{
+letter-spacing:1px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li{
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#5f9cff,#6a5cff);
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin-bottom:25px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+border-radius:5px;
+background:white;
+color:#333;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:#eee;
+}
+
+/* SERVICES */
+
+.services{
+padding:60px 40px;
+text-align:center;
+}
+
+.services h2{
+margin-bottom:40px;
+font-size:32px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#1e2a38;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2>Lingversity</h2>
+<ul>
+<li>Home</li>
+<li>Services</li>
+<li>About</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+<h1>Welcome to Lingversity</h1>
+<p>We create modern websites, teach digital skills, and help students grow in the tech world.</p>
+<button onclick="contactMessage()">Contact Us</button>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Learn HTML, CSS and JavaScript to build modern websites.</p>
+</div>
+
+<div class="card">
+<h3>Graphic Design</h3>
+<p>Master Photoshop, Illustrator and branding design.</p>
+</div>
+
+<div class="card">
+<h3>Digital Marketing</h3>
+<p>Grow businesses using social media and online marketing.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Lingversity. All rights reserved.</p>
+</footer>
+
+<script>
+
+function contactMessage(){
+alert("Thank you for visiting Lingversity! We will contact you soon.");
+}
+
+</script>
+
+</body>
+</html>
